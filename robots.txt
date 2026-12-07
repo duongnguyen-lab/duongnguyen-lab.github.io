@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://duongnguyen-lab.github.io/sitemap.xml
